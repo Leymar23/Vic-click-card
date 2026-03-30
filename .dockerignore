@@ -1,0 +1,33 @@
+# Dependencias (se instalan dentro del contenedor)
+node_modules
+vendor
+
+# Build local (se genera dentro del contenedor)
+public/build
+public/hot
+public/storage
+
+# Archivos de entorno
+.env
+.env.*
+
+# Tests
+tests
+phpunit.xml
+
+# Editor / IDE
+.vscode
+.idea
+*.swp
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.github
+.gitignore
+.gitattributes
+
+# Logs
+storage/logs
+npm-debug.log
